@@ -1,0 +1,14 @@
+Feature: E-commerce Checkout
+
+1. Users should be able to add products to their cart.
+2. Users should be able to apply a discount coupon.
+3. The system should calculate the final payable amount.
+4. Users should be able to pay using a credit card or UPI.
+5. After successful payment, an order confirmation
+   should be displayed.
+6. If payment fails, the user should be able to retry.
+
+Additional information:
+- The application supports mobile and desktop.
+- The checkout should be user-friendly.
+- The system should be secure.
